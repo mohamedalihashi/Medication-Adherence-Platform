@@ -1,0 +1,228 @@
+# Project: Intelligent Web and Mobile-Based Medication Adherence and Refill Management Platform
+
+## Overview
+Build a production-ready healthcare platform for chronic disease patients in Somalia. The system consists of:
+
+- Web Application for Admin, Doctors, and Pharmacists.
+- Mobile Application for Patients.
+- Secure REST API backend.
+- Real-time notifications and communication.
+- Mobile money payment integration.
+
+Follow clean architecture and modular design.
+
+---
+
+# User Roles
+
+1. Administrator web
+2. Doctor web
+3. Pharmacist web
+4. Patient app
+
+Implement Role-Based Access Control (RBAC).
+
+---
+
+# Authentication Module
+
+Features:
+- Registration
+- Login
+- Forgot Password
+- JWT Authentication
+- Password Encryption using bcrypt
+- Role-Based Access Control
+- Profile Management
+
+---
+
+# Patient Module (Flutter Mobile App)
+
+Features:
+- Manage Profile
+- View Medications
+- View Prescriptions
+- Request Medication Refills
+- View Payment History
+- Receive Notifications
+
+---
+
+# Doctor Module (React Web Dashboard)
+
+Features:
+- Manage Patients
+- Create Prescriptions
+- View Medication History
+- Generate Reports
+
+---
+
+# Pharmacy Module (React Web Dashboard)
+
+Features:
+- Manage Inventory
+- Approve Refill Requests
+- Verify Prescriptions
+- Confirm Payments
+
+---
+
+# Medication Reminder Module
+
+Features:
+- Daily Reminders
+- Push Notifications
+- In-App Notifications
+
+---
+
+# Refill Management Module
+
+Features:
+- Request Refill
+- Refill Tracking
+- Refill History
+
+---
+
+# Prescription Management Module
+
+Features:
+- Create Prescription
+- Upload Prescription
+- View Prescription History
+
+---
+
+# Payment Module
+
+Features:
+- EVC Plus Integration
+- Sahal Integration
+- Transaction History
+- Payment Confirmation
+
+---
+
+# Notification Module
+
+Features:
+- Medication Alerts
+- Refill Reminders
+- Payment Notifications
+
+---
+
+# Chat Module
+
+Features:
+- Patient ↔ Doctor Chat
+- Patient ↔ Pharmacy Chat
+- Real-Time Messaging using Socket.io
+
+---
+
+# Appointment Module
+
+Features:
+- Appointment Scheduling
+- Appointment Reminders
+
+---
+
+# Reports Module
+
+Features:
+- Medication Reports
+- Refill Reports
+- Payment Reports
+- PDF Report Generation
+
+---
+
+# Dashboard Module
+
+Admin Dashboard:
+- User Management
+- Statistics
+- Reports
+
+Doctor Dashboard:
+- Patient Management
+- Prescriptions
+- Reports
+
+Pharmacy Dashboard:
+- Inventory Management
+- Refill Requests
+- Payments
+
+Patient Dashboard:
+- Medications
+- Prescriptions
+- Refill Requests
+- Notifications
+
+---
+
+# Advanced Features
+
+- QR Code Prescription Verification
+- Real-Time Notifications using Socket.io
+- PDF Report Generation
+- Multi-Language Support (English and Somali)
+- Medicine Delivery Tracking
+
+---
+
+# Technology Stack
+
+Frontend Web:
+- React.js
+- Tailwind CSS
+- Shadcn UI
+
+Mobile App:
+- Flutter
+
+Backend:
+- Node.js
+- Express.js
+
+Database:
+- MongoDB Atlas
+
+Authentication:
+- JWT
+- bcrypt
+
+Real-Time Communication:
+- Socket.io
+
+Push Notifications:
+- Firebase Cloud Messaging (FCM)
+
+File Upload:
+- Multer
+- Cloudinary
+
+Payments:
+- EVC Plus API
+- Sahal API
+
+---
+
+# Coding Standards
+
+- Use MVC Architecture.
+- Use RESTful APIs.
+- Use reusable components.
+- Use async/await.
+- Use proper validation.
+- Implement error handling.
+- Write clean and scalable code.
+- Keep frontend and backend separated.
+- Use descriptive variable names.
+- Generate complete files instead of snippets.

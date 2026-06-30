@@ -1,0 +1,224 @@
+# Coding Standards
+
+Follow clean code principles and write production-ready code.
+
+## General Rules
+
+- Write clean, readable, and maintainable code.
+- Use descriptive variable and function names.
+- Keep files modular and reusable.
+- Avoid duplicate code.
+- Use async/await instead of promise chaining.
+- Handle all errors properly.
+- Validate all user inputs.
+- Follow REST API standards.
+- Keep frontend, backend, and mobile applications separated.
+- Generate complete files, not partial snippets.
+
+---
+
+## Architecture
+
+Follow:
+
+- MVC Architecture
+- Modular Folder Structure
+- RESTful API Design
+- Component-Based Frontend Architecture
+- Separation of Concerns
+
+---
+
+## Naming Conventions
+
+### Variables
+
+Use camelCase:
+
+- firstName
+- phoneNumber
+- refillStatus
+
+### Functions
+
+Use descriptive names:
+
+- createPrescription()
+- approveRefillRequest()
+- sendNotification()
+
+### React Components
+
+Use PascalCase:
+
+- LoginPage
+- PatientDashboard
+- PrescriptionCard
+
+### Database Collections
+
+Use plural names:
+
+- users
+- medications
+- prescriptions
+- payments
+
+---
+
+## Backend Standards
+
+- Use Express Router.
+- Use Controllers for business logic.
+- Use Middleware for authentication and authorization.
+- Keep database operations inside models.
+- Use environment variables for secrets.
+- Never hardcode API keys.
+- Use try-catch blocks for error handling.
+
+---
+
+## Frontend Standards
+
+- Use reusable components.
+- Use Tailwind CSS for styling.
+- Use Shadcn UI components when appropriate.
+- Keep pages and components separated.
+- Avoid inline styles.
+- Use custom hooks where necessary.
+
+---
+
+## Flutter Standards
+
+- Organize code into screens, widgets, models, and services.
+- Use Provider for state management.
+- Keep widgets reusable.
+- Use named routes.
+- Separate UI from business logic.
+
+---
+
+## API Standards
+
+Use REST conventions:
+
+GET
+POST
+PUT
+PATCH
+DELETE
+
+Examples:
+
+GET /api/patients
+POST /api/prescriptions
+PUT /api/refills/:id
+DELETE /api/medications/:id
+
+---
+
+## Authentication
+
+Use:
+
+- JWT Authentication
+- bcrypt Password Hashing
+- Role-Based Access Control (RBAC)
+
+Roles:
+
+- Admin
+- Doctor
+- Pharmacist
+- Patient
+
+---
+
+## Database Standards
+
+Use MongoDB Atlas.
+
+Collections:
+
+- users
+- patients
+- doctors
+- pharmacists
+- medications
+- prescriptions
+- refillRequests
+- appointments
+- payments
+- chats
+- notifications
+
+Use:
+
+- Mongoose Schema Validation
+- Timestamps
+- References between collections
+
+---
+
+## Error Handling
+
+Always:
+
+- Return meaningful error messages.
+- Use proper HTTP status codes.
+- Log server errors.
+- Prevent application crashes.
+
+Examples:
+
+200 OK
+201 Created
+400 Bad Request
+401 Unauthorized
+403 Forbidden
+404 Not Found
+500 Internal Server Error
+
+---
+
+## Security Standards
+
+Use:
+
+- JWT
+- bcrypt
+- Role-Based Access Control
+- Environment Variables
+- Input Validation
+- File Upload Validation
+
+Never:
+
+- Store plain text passwords.
+- Expose secret keys.
+- Trust client-side validation.
+
+---
+
+## Performance
+
+- Optimize database queries.
+- Use pagination.
+- Avoid unnecessary re-renders.
+- Use lazy loading when possible.
+- Keep components small and reusable.
+
+---
+
+## Documentation
+
+Generate:
+
+- API Documentation
+- ERD
+- DFD
+- Use Case Diagram
+- Swagger Documentation
+
+Always write scalable, maintainable, secure, and production-ready code.

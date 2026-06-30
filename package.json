@@ -1,0 +1,26 @@
+{
+  "name": "medication-adherence-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Intelligent Web and Mobile-Based Medication Adherence and Refill Management Platform for Chronic Disease Patients in Somalia with Mobile Money Payment Integration",
+  "author": "Final Year Project",
+  "license": "MIT",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "install:all": "npm install --workspaces",
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:frontend": "npm run dev --workspace frontend",
+    "dev": "concurrently -n backend,frontend -c green,cyan \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:mobile": "cd mobile && flutter run -d chrome",
+    "mobile": "cd mobile && flutter run -d chrome",
+    "mobile:android": "cd mobile && flutter run -d android",
+    "start:backend": "npm run start --workspace backend",
+    "build:frontend": "npm run build --workspace frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

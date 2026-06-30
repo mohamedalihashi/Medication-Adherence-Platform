@@ -1,0 +1,56 @@
+services:
+  # Local MongoDB (optional). To use MongoDB Atlas instead, set MONGO_URI
+  # in backend/.env to your Atlas connection string; this service can be ignored.
+  mongo:
+    image: mongo:7
+    container_name: medadhere-mongo
+    restart: unless-stopped
+    ports:
+      - '27017:27017'
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      test: ['CMD', 'mongosh', '--eval', "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+    container_name: medadhere-backend
+    restart: unless-stopped
+    env_file:
+      - ./backend/.env
+    environment:
+      # MONGO_URI comes from backend/.env. For the bundled local MongoDB, set:
+      #   MONGO_URI=mongodb://mongo:27017/medication_adherence
+      # For MongoDB Atlas, use your Atlas connection string in backend/.env.
+      NODE_ENV: production
+      PORT: 5000
+      CLIENT_URL: ${CLIENT_URL:-http://localhost:8080}
+    ports:
+      - '5000:5000'
+    depends_on:
+      mongo:
+        condition: service_healthy
+    volumes:
+      - backend-uploads:/app/src/uploads
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        # In the container, nginx proxies /api and /socket.io to the backend.
+        VITE_API_URL: /api
+        VITE_SOCKET_URL: ''
+    container_name: medadhere-frontend
+    restart: unless-stopped
+    ports:
+      - '8080:80'
+    depends_on:
+      - backend
+
+volumes:
+  mongo-data:
+  backend-uploads:

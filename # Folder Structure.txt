@@ -1,0 +1,139 @@
+# Folder Structure
+
+Follow a modular and scalable architecture.
+
+medication-adherence-platform/
+│
+├── backend/
+│   ├── src/
+│   │
+│   ├── config/
+│   │   ├── db.js
+│   │   ├── cloudinary.js
+│   │   └── firebase.js
+│   │
+│   ├── models/
+│   │   ├── User.js
+│   │   ├── Patient.js
+│   │   ├── Doctor.js
+│   │   ├── Pharmacist.js
+│   │   ├── Medication.js
+│   │   ├── Prescription.js
+│   │   ├── RefillRequest.js
+│   │   ├── Payment.js
+│   │   ├── Appointment.js
+│   │   ├── Chat.js
+│   │   └── Notification.js
+│   │
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   ├── patientController.js
+│   │   ├── doctorController.js
+│   │   ├── pharmacistController.js
+│   │   ├── medicationController.js
+│   │   ├── prescriptionController.js
+│   │   ├── refillController.js
+│   │   ├── paymentController.js
+│   │   ├── appointmentController.js
+│   │   ├── chatController.js
+│   │   └── notificationController.js
+│   │
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   ├── patientRoutes.js
+│   │   ├── doctorRoutes.js
+│   │   ├── pharmacistRoutes.js
+│   │   ├── medicationRoutes.js
+│   │   ├── prescriptionRoutes.js
+│   │   ├── refillRoutes.js
+│   │   ├── paymentRoutes.js
+│   │   ├── appointmentRoutes.js
+│   │   ├── chatRoutes.js
+│   │   └── notificationRoutes.js
+│   │
+│   ├── middleware/
+│   │   ├── authMiddleware.js
+│   │   ├── roleMiddleware.js
+│   │   ├── errorMiddleware.js
+│   │   └── uploadMiddleware.js
+│   │
+│   ├── services/
+│   │   ├── socketService.js
+│   │   ├── paymentService.js
+│   │   ├── emailService.js
+│   │   └── notificationService.js
+│   │
+│   ├── utils/
+│   │   ├── generateToken.js
+│   │   ├── pdfGenerator.js
+│   │   └── qrCodeGenerator.js
+│   │
+│   ├── uploads/
+│   ├── app.js
+│   └── server.js
+│
+├── frontend/
+│   ├── src/
+│   │
+│   ├── components/
+│   │   ├── common/
+│   │   ├── forms/
+│   │   ├── tables/
+│   │   ├── cards/
+│   │   ├── charts/
+│   │   └── layouts/
+│   │
+│   ├── pages/
+│   │   ├── auth/
+│   │   ├── admin/
+│   │   ├── doctor/
+│   │   ├── pharmacist/
+│   │   └── shared/
+│   │
+│   ├── services/
+│   │   ├── authService.js
+│   │   ├── patientService.js
+│   │   ├── medicationService.js
+│   │   ├── prescriptionService.js
+│   │   ├── refillService.js
+│   │   ├── paymentService.js
+│   │   └── appointmentService.js
+│   │
+│   ├── context/
+│   ├── hooks/
+│   ├── utils/
+│   ├── lib/
+│   ├── assets/
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── mobile/
+│   ├── lib/
+│   │
+│   ├── models/
+│   ├── services/
+│   ├── providers/
+│   ├── screens/
+│   │   ├── auth/
+│   │   ├── patient/
+│   │   ├── medication/
+│   │   ├── prescription/
+│   │   ├── refill/
+│   │   ├── payment/
+│   │   ├── chat/
+│   │   └── appointment/
+│   │
+│   ├── widgets/
+│   ├── utils/
+│   └── main.dart
+│
+├── docs/
+│   ├── ERD.png
+│   ├── DFD.png
+│   ├── UseCaseDiagram.png
+│   └── API_Documentation.md
+│
+├── .env
+├── .gitignore
+├── README.md
+└── package.json

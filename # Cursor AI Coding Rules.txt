@@ -1,0 +1,420 @@
+# Cursor AI Coding Rules
+
+When generating or modifying code for this project, adhere strictly to the following guidelines to maintain code quality, scalability, and modern healthcare UI standards.
+
+# 1. Design & UI/UX
+
+## Use Tailwind CSS
+- Use Tailwind utility classes for all styling.
+- Avoid inline styles.
+- Build responsive layouts.
+
+## Modern UI Defaults
+Use:
+
+- rounded-xl
+- rounded-2xl
+- shadow-sm
+- shadow-md
+- border-gray-200
+
+Maintain clean and professional healthcare interfaces.
+
+## Color Palette
+
+Primary Color:
+- Emerald
+
+Secondary Colors:
+- Slate
+- Zinc
+- White
+- Gray
+
+Use:
+
+- Emerald for primary actions.
+- Red for alerts.
+- Blue for informational elements.
+- Gray for secondary actions.
+
+## Typography
+
+Labels:
+
+text-sm text-gray-500
+
+Values:
+
+text-lg font-medium text-gray-900
+
+Headings:
+
+text-2xl font-bold
+
+Maintain clear visual hierarchy.
+
+## Animations
+
+Add:
+
+transition-all duration-200 ease-in-out
+
+Interactive elements must have hover states.
+
+Buttons should include:
+
+hover:scale-105
+
+Cards should include:
+
+hover:shadow-md
+
+---
+
+# 2. Code Architecture & Standards
+
+Use ES6+ syntax.
+
+Always use:
+
+- Arrow functions
+- Template literals
+- Destructuring
+- Async/Await
+
+Avoid:
+
+- jQuery
+- Unnecessary libraries
+- Duplicate code
+
+Follow:
+
+- MVC Architecture
+- Modular Folder Structure
+- REST API Design
+- Reusable Components
+- Separation of Concerns
+
+---
+
+# 3. React Standards
+
+Use:
+
+- Functional Components
+- Hooks
+- Custom Hooks
+- Context API
+
+Avoid class components.
+
+Separate:
+
+- Components
+- Pages
+- Services
+- Hooks
+- Utilities
+
+Keep components small and reusable.
+
+---
+
+# 4. Backend Standards
+
+Use:
+
+- Node.js
+- Express.js
+- MongoDB Atlas
+
+Follow:
+
+- Controller Layer
+- Route Layer
+- Model Layer
+- Middleware Layer
+
+Business logic belongs inside controllers.
+
+Use Express Router.
+
+Never hardcode:
+
+- API keys
+- Database URLs
+- Secrets
+
+Store secrets inside .env files.
+
+---
+
+# 5. Database Standards
+
+Use Mongoose.
+
+Collections:
+
+- users
+- patients
+- doctors
+- pharmacists
+- medications
+- prescriptions
+- refillRequests
+- payments
+- appointments
+- chats
+- notifications
+
+Enable:
+
+timestamps: true
+
+Use references where appropriate.
+
+Validate all fields.
+
+---
+
+# 6. Authentication & Security
+
+Use:
+
+- JWT Authentication
+- bcrypt Password Hashing
+- Role-Based Access Control
+
+Roles:
+
+- Admin
+- Doctor
+- Pharmacist
+- Patient
+
+Protect private routes.
+
+Validate all inputs.
+
+Never store passwords in plain text.
+
+---
+
+# 7. Flutter Standards
+
+Use:
+
+- Provider State Management
+- Named Routes
+- Reusable Widgets
+
+Organize code into:
+
+- screens
+- widgets
+- models
+- providers
+- services
+
+Separate UI from business logic.
+
+---
+
+# 8. Real-Time Features
+
+Use Socket.io for:
+
+- Chat
+- Notifications
+- Refill Updates
+- Appointment Updates
+
+Real-time updates must happen instantly.
+
+---
+
+# 9. Push Notifications
+
+Use Firebase Cloud Messaging (FCM).
+
+Send:
+
+- Medication reminders
+- Refill reminders
+- Payment notifications
+- Appointment reminders
+
+---
+
+# 10. File Uploads
+
+Use:
+
+- Multer
+- Cloudinary
+
+Support:
+
+- Prescription files
+- Medical documents
+- Profile images
+
+Validate file types.
+
+---
+
+# 11. API Standards
+
+Follow REST conventions.
+
+Use:
+
+GET
+POST
+PUT
+PATCH
+DELETE
+
+Examples:
+
+GET /api/patients
+
+POST /api/prescriptions
+
+PUT /api/refills/:id
+
+DELETE /api/medications/:id
+
+Return proper HTTP status codes.
+
+---
+
+# 12. Error Handling
+
+Always:
+
+Use try-catch blocks.
+
+Return meaningful messages.
+
+Use:
+
+200 OK
+201 Created
+400 Bad Request
+401 Unauthorized
+403 Forbidden
+404 Not Found
+500 Internal Server Error
+
+Prevent application crashes.
+
+---
+
+# 13. Dashboard UI Standards
+
+Admin Dashboard
+
+- Statistics Cards
+- Charts
+- User Management
+- Reports
+
+Doctor Dashboard
+
+- Patient Management
+- Prescriptions
+- Reports
+
+Pharmacy Dashboard
+
+- Inventory Management
+- Refill Requests
+- Payments
+
+Patient Dashboard
+
+- Medications
+- Prescriptions
+- Refill Requests
+- Notifications
+
+Use:
+
+Cards
+Tables
+Dialogs
+Dropdown Menus
+Pagination
+
+Prefer Shadcn UI components.
+
+---
+
+# 14. Reports
+
+Generate:
+
+- Medication Reports
+- Refill Reports
+- Payment Reports
+
+Support:
+
+- PDF Export
+
+---
+
+# 15. Performance
+
+Use:
+
+- Pagination
+- Lazy Loading
+- Memoization
+- Optimized Queries
+
+Avoid unnecessary re-renders.
+
+---
+
+# 16. Documentation
+
+Generate:
+
+- ERD
+- DFD
+- Use Case Diagram
+- Swagger API Documentation
+
+---
+
+# 17. AI Behavior
+
+Always:
+
+- Generate complete files.
+- Produce production-ready code.
+- Create responsive UI.
+- Handle errors properly.
+- Use reusable components.
+- Use descriptive variable names.
+- Write scalable and maintainable code.
+
+Never:
+
+- Leave TODO comments.
+- Generate incomplete code.
+- Use unnecessary dependencies.
+- Use deprecated syntax.
+
+Prioritize:
+
+- Flexbox
+- CSS Grid
+- Clean architecture
+- Accessibility
+- Performance
+- Maintainability
